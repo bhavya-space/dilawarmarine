@@ -29,10 +29,10 @@ npx serve .
 ## Updating Contact & Social Links
 Edit `js/config.js` (`window.DILAWAR_CONFIG.socials`, `phones`, `emails`, `whatsappBase`). Social icons render only when their `url` is non-empty.
 
-## Deploying to Netlify (`https://dilawarmarine-web.netlify.app/`)
+## Deploying to Netlify (`https://dilawarmarine.netlify.app/`)
 1. Push this repository to GitHub (`https://github.com/bhavya-space/dilawarmarine.git`).
 2. In **Netlify Dashboard -> Add new site -> Import an existing project -> GitHub**:
    - Select `bhavya-space/dilawarmarine`
    - **Build command**: *(leave blank)*
    - **Publish directory**: `.` *(configured automatically via `netlify.toml`)*
-3. Set site name to `dilawarmarine-web` (`https://dilawarmarine-web.netlify.app/`). Netlify automatically applies `_headers` and `_redirects`.
+3. Set site name to `dilawarmarine` (`https://dilawarmarine.netlify.app/`). Netlify automatically applies `_headers` and `_redirects`.

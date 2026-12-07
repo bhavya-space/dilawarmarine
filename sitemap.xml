@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dilawarmarine-web.netlify.app/</loc><priority>1.0</priority></url>
-  <url><loc>https://dilawarmarine-web.netlify.app/avr/</loc><priority>0.8</priority></url>
-  <url><loc>https://dilawarmarine-web.netlify.app/relay/</loc><priority>0.8</priority></url>
-  <url><loc>https://dilawarmarine-web.netlify.app/control-module/</loc><priority>0.8</priority></url>
-  <url><loc>https://dilawarmarine-web.netlify.app/plc-controller-module/</loc><priority>0.8</priority></url>
-  <url><loc>https://dilawarmarine-web.netlify.app/contact-us/</loc><priority>0.9</priority></url>
+  <url><loc>https://dilawarmarine.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://dilawarmarine.netlify.app/avr/</loc><priority>0.8</priority></url>
+  <url><loc>https://dilawarmarine.netlify.app/relay/</loc><priority>0.8</priority></url>
+  <url><loc>https://dilawarmarine.netlify.app/control-module/</loc><priority>0.8</priority></url>
+  <url><loc>https://dilawarmarine.netlify.app/plc-controller-module/</loc><priority>0.8</priority></url>
+  <url><loc>https://dilawarmarine.netlify.app/contact-us/</loc><priority>0.9</priority></url>
 </urlset>
